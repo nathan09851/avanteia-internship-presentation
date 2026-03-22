@@ -32,8 +32,8 @@ This is a fully interactive, animated HTML presentation summarising a **60+ hour
 | Detail         | Info                              |
 |----------------|-----------------------------------|
 | **Student**    | Natanael Michael D'Souza          |
-| **Seat No.**   | 2302349                           |
-| **PRN**        | 202304293                         |
+| **Seat No.**   | ****349                           |
+| **PRN**        | *****4293                         |
 | **Institution**| St. Xavier's College, Mapusa–Goa  |
 | **Mentor**     | Ms. Melissa Rodrigues             |
 | **Company**    | Avanteia Private Limited          |
